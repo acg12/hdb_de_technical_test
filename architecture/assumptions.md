@@ -16,4 +16,4 @@
 1. Tableau is run on AWS, hence all underlying Tableau servers are managed on AWS, on EC2 instances inside private subnets and accessed through a controlled entry path through Application Load Balancer (ALB)
 2. Tableau servers reach Athena API through Athena Interfae VPC Endpoint with AWS PrivateLink.
 3. AWS Glue Data Catalog stores table schema and partition metadata required by Athena.
-4. Athena reads curated data and writes query results to Amazon S3 through the Amazon network, not public network
+4. Athena reads curated data and writes query results to Amazon S3 through the Amazon network, not public network.
