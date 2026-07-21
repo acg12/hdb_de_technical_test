@@ -10,6 +10,7 @@
 7. S3 bucket uses encryption and lifecycle policies.
 8. On success of the Lambda function pulling all new files, a Glue ETL Job will be triggered to do cleaning/validation/transformation as detailed in the notebook.
 9. Glue crawlers feed data schema into AWS Glue Data Catalog to be used by AWS Athena later on.
+10. AWS Lambda assumes IAM role with least-privileges to perform operations to S3.
 
 ## Data Exploitation diagram
 1. Tableau is run on AWS, hence all underlying Tableau servers are managed on AWS, on EC2 instances inside private subnets and accessed through a controlled entry path through Application Load Balancer (ALB)
